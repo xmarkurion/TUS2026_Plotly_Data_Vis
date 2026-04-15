@@ -1,5 +1,5 @@
-dashboard_app:
-  dashapp:
+services:
+  dashboardapp:
     build: .
     ports:
       - "8050:8050"
