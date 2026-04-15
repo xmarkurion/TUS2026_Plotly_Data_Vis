@@ -1,0 +1,10 @@
+dashboard_app:
+  dashapp:
+    build: .
+    ports:
+      - "8050:8050"
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - .:/app
